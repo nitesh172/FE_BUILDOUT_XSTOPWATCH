@@ -27,7 +27,7 @@ function App() {
     const minutes = Math.floor((ms / 60000) % 60)
     const seconds = Math.floor((ms / 1000) % 60)
 
-    const m = minutes < 10 ? `0${minutes}` : minutes
+    const m = minutes < 10 ? `${minutes}` : minutes
     const s = seconds < 10 ? `0${seconds}` : seconds
 
     return `${m}:${s}`
